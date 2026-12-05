@@ -10,6 +10,10 @@
 
 - [Agent 平台参考架构](solutions/agent-platform-reference-architecture.md)
 
+## 待研究问题
+
+- [ ] A2A Agent Card 是由 A2A Agent 硬编码（hard code），还是由宿主 Agent 提供？（记录日期：2026-12-05）
+
 ## 维护约定
 
 - 新主题优先新增专题文档，再从本页建立链接。
