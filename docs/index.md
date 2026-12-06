@@ -9,6 +9,7 @@
 ## 方案
 
 - [Agent 平台参考架构](solutions/agent-platform-reference-architecture.md)
+- [iMessage → DSH → A2A → pi Agent（含 Web Search）](solutions/im-dsh-a2a-pi-web-search.md)
 
 ## 待研究问题
 
